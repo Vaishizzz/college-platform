@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Admin Dashboard</h2>
+
+<table class="table">
+    <tr>
+        <th>Username</th>
+        <th>Role</th>
+        <th>Department</th>
+    </tr>
+
+    {% for u in users %}
+    <tr>
+        <td>{{ u.username }}</td>
+        <td>{{ u.role }}</td>
+        <td>{{ u.department }}</td>
+    </tr>
+    {% endfor %}
+</table>
+<div class="service-card">
+    <a href="/admin/logs">View User Logs</a>
+</div>
+
+
+<a href="/logout" onclick="return confirmLogout()">Logout</a>
+{% endblock %}

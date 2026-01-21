@@ -1,0 +1,206 @@
+/* ===============================
+   GLOBAL
+================================ */
+body {
+    margin: 0;
+    font-family: "Segoe UI", Roboto, Arial, sans-serif;
+    background-color: #f4f6f9;
+    color: #333;
+}
+
+a {
+    text-decoration: none;
+    color: #0d6efd;
+}
+
+h2, h3 {
+    margin-top: 0;
+}
+
+/* ===============================
+   NAVBAR
+================================ */
+.navbar {
+    background-color: #ffffff;
+    padding: 12px 30px;
+    display: flex;
+    align-items: center;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+.navbar img {
+    height: 45px;
+    margin-right: 12px;
+}
+
+.navbar span {
+    font-size: 20px;
+    font-weight: 600;
+    color: #003366;
+}
+
+/* ===============================
+   AUTH FORMS (LOGIN / SIGNUP)
+================================ */
+.login-container {
+    min-height: calc(100vh - 80px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.login-box {
+    background: #ffffff;
+    padding: 30px 35px;
+    width: 100%;
+    max-width: 380px;   /* FIXED WIDTH */
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.login-box h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #003366;
+}
+
+.login-box input,
+.login-box select {
+    width: 100%;
+    padding: 10px 12px;
+    margin-bottom: 14px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+.login-box button {
+    width: 100%;
+    padding: 10px;
+    background-color: #003366;
+    border: none;
+    color: white;
+    font-size: 15px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.login-box button:hover {
+    background-color: #002244;
+}
+
+.error {
+    color: #dc3545;
+    text-align: center;
+    font-size: 14px;
+}
+
+/* ===============================
+   DASHBOARD
+================================ */
+.dashboard-container {
+    padding: 30px;
+}
+
+.dashboard-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.dashboard-header h2 {
+    color: #003366;
+}
+
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 20px;
+}
+
+.dashboard-card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    transition: transform 0.2s ease;
+}
+
+.dashboard-card:hover {
+    transform: translateY(-4px);
+}
+
+.dashboard-card h3 {
+    color: #003366;
+}
+
+.dashboard-card p {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 15px;
+}
+
+/* ===============================
+   BUTTONS
+================================ */
+.btn {
+    display: inline-block;
+    padding: 8px 14px;
+    background-color: #0d6efd;
+    color: white;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.btn:hover {
+    background-color: #0b5ed7;
+}
+
+.logout-btn {
+    background-color: #dc3545;
+}
+
+.logout-btn:hover {
+    background-color: #bb2d3b;
+}
+
+/* ===============================
+   COMMUNITY
+================================ */
+.community-box {
+    max-width: 700px;
+    margin: auto;
+}
+
+.community-post {
+    background: white;
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+.form-card {
+    width: 360px;
+    margin: 80px auto;
+    padding: 25px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+}
+
+.form-card input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 12px;
+}
+
+.btn {
+    width: 100%;
+    padding: 10px;
+    background: #0047ab;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
